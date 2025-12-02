@@ -1,0 +1,65 @@
+
+        body {
+            font-family: 'Inter', sans-serif;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        /* Dark mode specific styles */
+        .dark {
+            background-color: #1a202c;
+            /* Dark background */
+            color: #e2e8f0;
+            /* Light text */
+        }
+
+        .dark .bg-white {
+            background-color: #2d3748;
+            /* Darker background for cards */
+        }
+
+        .dark .text-gray-800 {
+            color: #e2e8f0;
+        }
+
+        .dark .text-gray-600 {
+            color: #a0aec0;
+        }
+
+        .dark .border-gray-200 {
+            border-color: #4a5568;
+        }
+
+        .dark .shadow-md {
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.5), 0 2px 4px -1px rgba(0, 0, 0, 0.3);
+        }
+
+        .dark .hover\:bg-gray-100:hover {
+            background-color: #4a5568;
+        }
+
+        .dark .hover\:text-gray-900:hover {
+            color: #e2e8f0;
+        }
+
+        .dark .hover\:bg-orange-600:hover {
+            background-color: #dd6b20;
+            /* Darker orange hover */
+        }
+
+        .dark .bg-orange-500 {
+            background-color: #dd6b20;
+        }
+
+        .dark .text-orange-500 {
+            color: #dd6b20;
+        }
+
+        /* Mobile navigation drawer animation */
+        .mobile-nav-drawer {
+            transform: translateX(100%);
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .mobile-nav-drawer.open {
+            transform: translateX(0);
+        }
